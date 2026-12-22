@@ -29,7 +29,7 @@ A **software-based PWM DC motor speed controller** using an Arduino, a 2N2222 tr
 * Built and verified the complete electrical circuit layout using the Tinkercad online simulation workspace.
 * Checked the hardware paths using the schematic below to ensure proper transistor biasing and driver grounding.
 
-![Project Preview](./img/arduino-dc-motor-siumulation.gif)
+![Project Preview](./img/arduino-dc-motor-simulation.gif)
 [![Tinkercad Design](https://img.shields.io/badge/Tinkercad-View%20Design-brightgreen?style=for-the-badge&logo=tinkercad)](https://www.tinkercad.com/things/hM7xuqlaAPW-arduino-dc-motor-controller?sharecode=fTR0VJ1MF7x52sB05V9uynOJFpLAZXVYweU7w-ntLRI)
 
 ![schematic](./img/arduino_dc_motor_controller1-schematic.jpg)
